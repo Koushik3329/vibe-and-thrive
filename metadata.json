@@ -1,0 +1,7 @@
+{
+  "name": "Vibe & Thrive",
+  "description": "A mobile application to help users make meaningful connections, either by finding people with similar hobbies (Vibe Mode) or connecting with professional mentors (Thrive Mode).",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
